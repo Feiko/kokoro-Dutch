@@ -1,16 +1,14 @@
-# PyTorch and related libraries
-# Updated for MPS autocast support (requires PyTorch 2.1+)
-torch==2.8.0
-torchvision==0.23.0
-torchaudio==2.8.0
+# NOTE: Strict versions are commented out to preserve the highly optimized 
+# PyTorch installation provided by the NVIDIA DGX Docker container.
+# torch==2.8.0
+# torchvision==0.23.0
+# torchaudio==2.8.0
 
 # Audio processing libraries
 soundfile>=0.12.0
 librosa>=0.9.0
 
 # Montreal Forced Aligner for phoneme duration extraction
-# Install via conda: conda install -c conda-forge montreal-forced-aligner
-# Or pip: pip install montreal-forced-aligner
 montreal-forced-aligner>=3.0.0
 tgt>=1.4.4  # TextGrid tools for parsing MFA output
 
@@ -32,16 +30,6 @@ werkzeug>=1.0.1
 pillow
 absl-py>=0.4
 
-# Standard library dependencies (usually included with Python)
-# os
-# json
-# logging
-# re
-# typing
-# dataclasses
-
-# Optional: For better performance (if using CUDA)
-# torch-audio  # Alternative audio processing
-
-# Development and debugging (optional)
-matplotlib>=3.5.0  # For visualization during development
+# Development and debugging
+# Enabled for visualizing waveforms and loss curves in VS Code
+matplotlib>=3.5.0
